@@ -349,7 +349,7 @@ The project includes an interactive dashboard built with **Streamlit** and **Plo
 
 ### Dashboard Preview
 
-![Dashboard Preview](dashboard/Retail Sales & Inventory Dashboard.pdf)
+[View Dashboard PDF](dashboard/Retail%20Sales%20%26%20Inventory%20Dashboard.pdf)
 
 ---
 
