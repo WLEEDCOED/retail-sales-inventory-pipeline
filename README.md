@@ -348,8 +348,8 @@ The project includes an interactive dashboard built with **Streamlit** and **Plo
 * City and product category filters
 
 ### Dashboard Preview
+<img width="1888" height="856" alt="Screenshot 2026-05-24 055144" src="https://github.com/user-attachments/assets/5528dcc0-3110-41ba-8c60-66ad3cf145fe" />
 
-[View Dashboard PDF](dashboard/Retail%20Sales%20%26%20Inventory%20Dashboard.pdf)
 
 ---
 
