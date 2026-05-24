@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PostgreSQL / local files
+*.db
+*.sqlite
+
+# Large/raw data files
+data/raw/
+data/processed/
+
+# Optional dashboard screenshots can stay
+# dashboard/dashboard_screenshot.png
